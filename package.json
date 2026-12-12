@@ -27,7 +27,7 @@
     "release": "release-it"
   },
   "devDependencies": {
-    "release-it": "^15.0.0",
+    "release-it": "^21.2.0",
     "vite": "^2.9.8"
   },
   "dependencies": {
